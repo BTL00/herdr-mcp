@@ -1,0 +1,6 @@
+herdr-mcp
+Copyright 2026 Piotr Bomba
+
+This product is an unofficial MCP server for herdr-core and is not
+affiliated with or endorsed by the herdr project. It runs the herdr-core
+`hc` command line tool and contains no herdr code.
